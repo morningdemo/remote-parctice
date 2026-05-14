@@ -1,8 +1,8 @@
 def greet(name):
-    return f"Hello, {name}!"
+    return f"Hi, {name}! Ready to pay?"
 
 def farewell(name):
-    return f"Goodbye, {name}!"
+    return f"Bye, {name}! Payment processed."
 
 class Calculator:
     def add(self, a, b):
