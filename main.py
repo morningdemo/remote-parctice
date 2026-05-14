@@ -1,11 +1,3 @@
 ﻿print("Hello Git!")
-print("Login feature in progress...")
+print("Hello GitV2!")
 
-def login(username, password):
-    if username == "admin" and password == "secret":
-        return True
-    return False
-
-if __name__ == "__main__":
-    print(login("admin", "secret"))
-EOF
